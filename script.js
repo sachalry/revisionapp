@@ -13,6 +13,15 @@ const COURSES = [
     icon: "⚛️",
     color: "#6fd4ff",
     stats: ["6 chapitres", "35 flashcards", "30 questions", "16 exercices"]
+  },
+  {
+    title: "Maths",
+    subject: "Maths - S1",
+    description: "Logique, Ensembles, Dénombrement, Probabilités, Suites, Fonctions usuelles, Primitives & Intégrales",
+    url: "./maths/",
+    icon: "📐",
+    color: "#7c9eff",
+    stats: ["7"]
   }
 ];
 
