@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Révisions S1 — Maths EPITA</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <nav id="navbar">
+    <div class="nav-brand" onclick="goTo('accueil')">📐 Révisions S1</div>
+    <div class="nav-links">
+      <button class="nav-btn" data-view="accueil" onclick="goTo('accueil')">Accueil</button>
+      <button class="nav-btn" data-view="cours" onclick="goTo('cours')">Cours</button>
+      <button class="nav-btn" data-view="memo" onclick="goTo('memo')">Fiche mémo</button>
+      <button class="nav-btn" data-view="flashcards" onclick="goTo('flashcards')">Flashcards</button>
+      <button class="nav-btn" data-view="quiz" onclick="goTo('quiz')">Quiz</button>
+      <button class="nav-btn" data-view="exercices" onclick="goTo('exercices')">Exercices</button>
+    </div>
+    <div class="nav-xp">⭐ <span id="xp-count">0</span> XP</div>
+  </nav>
+
+  <main id="view-root" class="fade-in"></main>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
