@@ -22,6 +22,15 @@ const COURSES = [
     icon: "📐",
     color: "#7c9eff",
     stats: ["7"]
+  },
+  {
+    title: "Trigo - Fiche technique",
+    subject: "Maths",
+    description: "Infos utiles sur les fonctions cosinus, sinus, tangeante et arctangeante",
+    url: "./maths/trigo/",
+    icon: "📐",
+    color: "#7c9eff",
+    stats: ["tres utile"]
   }
 ];
 
